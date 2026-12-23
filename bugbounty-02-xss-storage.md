@@ -1,4 +1,4 @@
-# Estudo de Caso: Stored XSS → Session Hijacking via Roubo de JWT
+#  Stored XSS → Session Hijacking via Roubo de JWT
 
 ![Severidade](https://img.shields.io/badge/Severidade-Crítica-F2685A?style=flat-square&labelColor=0A0F17)
 ![Classe](https://img.shields.io/badge/Stored_XSS-Session_Hijacking-35E0C9?style=flat-square&labelColor=0A0F17)
