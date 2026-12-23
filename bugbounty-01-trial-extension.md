@@ -1,4 +1,4 @@
-# Estudo de Caso: Extensão Arbitrária de Trial via Timestamp Controlado pelo Cliente
+#  Extensão Arbitrária de Trial via Timestamp Controlado pelo Cliente
 
 ![Severidade](https://img.shields.io/badge/Severidade-Alta-F2685A?style=flat-square&labelColor=0A0F17)
 ![Classe](https://img.shields.io/badge/Business_Logic-External_Parameter_Control-35E0C9?style=flat-square&labelColor=0A0F17)
